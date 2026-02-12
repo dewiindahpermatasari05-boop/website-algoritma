@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi Algoritma dan Pemrograman</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #333;
+            overflow: hidden;
+        }
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #4CAF50;
+        }
+        pre {
+            background-color: #f4f4f4;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+        .quiz {
+            margin-top: 20px;
+        }
+        .question {
+            margin-bottom: 15px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #result {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Edukasi Algoritma dan Pemrograman</h1>
+        <p>Belajar algoritma dasar, flowchart, contoh coding, dan latihan soal interaktif.</p>
+    </header>
+    <nav>
+        <a href="#algoritma">Algoritma Dasar</a>
+        <a href="#flowchart">Flowchart</a>
+        <a href="#coding">Contoh Coding</a>
+        <a href="#latihan">Latihan Soal</a>
+    </nav>
+    
+    <section id="algoritma">
+        <h2>Algoritma Dasar</h2>
+        <p>Algoritma adalah urutan langkah-langkah logis untuk menyelesaikan suatu masalah. Contoh algoritma sederhana: mencari bilangan terbesar dari tiga bilangan.</p>
+        <ol>
+            <li>Masukkan tiga bilangan: A, B, C.</li>
+            <li>Jika A > B, maka bandingkan A dengan C; jika tidak, bandingkan B dengan C.</li>
+            <li>Tampilkan bilangan terbesar.</li>
+            
+            <h1>Materi Algoritma Dasar</h1>
+            <h1>Materi Algoritma Dasar</h1>
+
+    <h2>Pengantar Algoritma Dasar</h2>
+    <p>Algoritma adalah urutan langkah-langkah logis dan terstruktur untuk menyelesaikan suatu masalah atau melakukan tugas tertentu. Kata ini berasal dari nama matematikawan Persia, Al-Khwarizmi. Algoritma adalah dasar dari pemrograman komputer, tetapi konsepnya juga berlaku dalam kehidupan sehari-hari, seperti resep masak atau instruksi merakit furnitur.</p>
+
+    <h2>Karakteristik Utama Algoritma</h2>
+    <ul>
+        <li><strong>Finiteness</strong>: Algoritma harus berakhir dalam waktu terbatas.</li>
+        <li><strong>Definiteness</strong>: Setiap langkah harus jelas dan tidak ambigu.</li>
+        <li><strong>Input</strong>: Menerima data masukan (bisa nol).</li>
+        <li><strong>Output</strong>: Menghasilkan hasil atau output.</li>
+        <li><strong>Effectiveness</strong>: Langkah-langkah harus dapat dieksekusi secara praktis.</li>
+    </ul>
+    <p>Algoritma sering diwakili dalam bentuk pseudocode (kode semu) atau flowchart untuk memudahkan pemahaman sebelum diimplementasikan dalam bahasa pemrograman seperti Python, Java, atau C++.</p>
+
+    <h2>Contoh Algoritma Dasar</h2>
+    <p>Berikut beberapa contoh algoritma sederhana dengan penjelasan langkah-langkah. Saya sertakan pseudocode untuk kejelasan.</p>
+
+    <h3>1. Algoritma Mencari Nilai Maksimum dalam Array</h3>
+    <p><strong>Masalah</strong>: Temukan nilai terbesar dari sekumpulan angka.</p>
+    <p><strong>Langkah-langkah</strong>:</p>
+    <ol>
+        <li>Inisialisasi variabel <code>max</code> dengan nilai pertama dalam array.</li>
+        <li>Untuk setiap elemen berikutnya dalam array:
+            <ul>
+                <li>Jika elemen tersebut lebih besar dari <code>max</code>, update <code>max</code> dengan elemen itu.</li>
+            </ul>
+        </li>
+        <li>Output <code>max</code>.</li>
+    </ol>
+    <p><strong>Pseudocode</strong>:</p>
+    <pre><code>function findMax(array):
+    max = array[0]
+    for each element in array:
+        if element > max:
+            max = element
+    return max</code></pre>
+    <p><strong>Contoh</strong>: Array [3, 7, 2, 9, 5] → Output: 9.</p>
+
+    <h3>2. Algoritma Bubble Sort (Pengurutan Sederhana)</h3>
+    <p><strong>Masalah</strong>: Urutkan array angka dari kecil ke besar.</p>
+    <p><strong>Langkah-langkah</strong>:</p>
+    <ol>
+        <li>Ulangi proses untuk setiap elemen dalam array.</li>
+        <li>Bandingkan elemen bersebelahan; jika tidak dalam urutan, tukar.</li>
+        <li>Ulangi hingga tidak ada pertukaran lagi.</li>
+    </ol>
+    <p><strong>Pseudocode</strong>:</p>
+    <pre><code>function bubbleSort(array):
+    n = length of array
+    for i from 0 to n-1:
+        for j from 0 to n-i-1:
+            if array[j] > array[j+1]:
+                swap array[j] and array[j+1]
+    return array</code></pre>
+    <p><strong>Contoh</strong>: Array [5, 3, 8, 1] → Output: [1, 3, 5, 8].</p>
+    <p><strong>Kompleksitas</strong>: O(n²), cocok untuk data kecil.</p>
+
+    <h3>3. Algoritma Linear Search (Pencarian Linear)</h3>
+    <p><strong>Masalah</strong>: Cari apakah suatu nilai ada dalam array.</p>
+    <p><strong>Langkah-langkah</strong>:</p>
+    <ol>
+        <li>Mulai dari elemen pertama.</li>
+        <li>Bandingkan dengan nilai target; jika cocok, return indeks.</li>
+        <li>Jika tidak, lanjut ke elemen berikutnya.</li>
+        <li>Jika sampai akhir tidak ditemukan, return "tidak ada".</li>
+    </ol>
+    <p><strong>Pseudocode</strong>:</p>
+    <pre><code>function linearSearch(array, target):
+    for i from 0 to length of array - 1:
+        if array[i] == target:
+            return i
+    return -1</code></pre>
+    <p><strong>Contoh</strong>: Array [10, 20, 30], Target 20 → Output: Indeks 1.</p>
+
+    <h2>Tips untuk Belajar Lebih Lanjut</h2>
+    <ul>
+        <li><strong>Latihan</strong>: Coba implementasikan algoritma di atas dalam bahasa pemrograman favoritmu. Gunakan platform seperti LeetCode atau HackerRank untuk soal tambahan.</li>
+        <li><strong>Sumber</strong>: Buku "Introduction to Algorithms" oleh Cormen et al., atau tutorial online di Khan Academy dan Coursera.</li>
+        <li><strong>Konsep Lanjutan</strong>: Setelah dasar, pelajari kompleksitas algoritma (Big O), rekursi, dan struktur data seperti stack/queue.</li>
+    </ul>
+    <p>Jika Anda ingin contoh spesifik, penjelasan lebih detail, atau materi tentang algoritma tertentu (misalnya sorting atau searching), beri tahu saya!</p>
+
+    <h2>Pengantar Algoritma Dasar</h2>
+    <p>Algoritma adalah urutan langkah-langkah logis dan terstruktur untuk menyelesaikan suatu masalah atau melakukan tugas tertentu. Kata ini berasal dari nama matematikawan Persia, Al-Khwarizmi. Algoritma adalah dasar dari pemrograman komputer, tetapi konsepnya juga berlaku dalam kehidupan sehari-hari, seperti resep masak atau instruksi merakit furnitur.</p>
+
+    <h2>Karakteristik Utama Algoritma</h2>
+    <ul>
+        <li><strong>Finiteness</strong>: Algoritma harus berakhir dalam waktu terbatas.</li>
+        <li><strong>Definiteness</strong>: Setiap langkah harus jelas dan tidak ambigu.</li>
+        <li><strong>Input</strong>: Menerima data masukan (bisa nol).</li>
+        <li><strong>Output</strong>: Menghasilkan hasil atau output.</li>
+        <li><strong>Effectiveness</strong>: Langkah-langkah harus dapat dieksekusi secara praktis.</li>
+    </ul>
+    <p>Algoritma sering diwakili dalam bentuk pseudocode (kode semu) atau flowchart untuk memudahkan pemahaman sebelum diimplementasikan dalam bahasa pemrograman seperti Python, Java, atau C++.</p>
+
+    <h2>Contoh Algoritma Dasar</h2>
+    <p>Berikut beberapa contoh algoritma sederhana dengan penjelasan langkah-langkah. Saya sertakan pseudocode untuk kejelasan.</p>
+
+    <h3>1. Algoritma Mencari Nilai Maksimum dalam Array</h3>
+    <p><strong>Masalah</strong>: Temukan nilai terbesar dari sekumpulan angka.</p>
+    <p><strong>Langkah-langkah</strong>:</p>
+    <ol>
+        <li>Inisialisasi variabel <code>max</code> dengan nilai pertama dalam array.</li>
+        <li>Untuk setiap elemen berikutnya dalam array:
+            <ul>
+                <li>Jika elemen tersebut lebih besar dari <code>max</code>, update <code>max</code> dengan elemen itu.</li>
+            </ul>
+        </li>
+        <li>Output <code>max</code>.</li>
+    </ol>
+    <p><strong>Pseudocode</strong>:</p>
+    <pre><code>function findMax(array):
+    max = array[0]
+    for each element in array:
+        if element > max:
+            max = element
+    return max</code></pre>
+    <p><strong>Contoh</strong>: Array [3, 7, 2, 9, 5] → Output: 9.</p>
+
+    <h3>2. Algoritma Bubble Sort (Pengurutan Sederhana)</h3>
+    <p><strong>Masalah</strong>: Urutkan array angka dari kecil ke besar.</p>
+    <p><strong>Langkah-langkah</strong>:</p>
+    <ol>
+        <li>Ulangi proses untuk setiap elemen dalam array.</li>
+        <li>Bandingkan elemen bersebelahan; jika tidak dalam urutan, tukar.</li>
+        <li>Ulangi hingga tidak ada pertukaran lagi.</li>
+    </ol>
+    <p><strong>Pseudocode</strong>:</p>
+    <pre><code>function bubbleSort(array):
+    n = length of array
+    for i from 0 to n-1:
+        for j from 0 to n-i-1:
+            if array[j] > array[j+1]:
+                swap array[j] and array[j+1]
+    return array</code></pre>
+    <p><strong>Contoh</strong>: Array [5, 3, 8, 1] → Output: [1, 3, 5, 8].</p>
+    <p><strong>Kompleksitas</strong>: O(n²), cocok untuk data kecil.</p>
+
+    <h3>3. Algoritma Linear Search (Pencarian Linear)</h3>
+    <p><strong>Masalah</strong>: Cari apakah suatu nilai ada dalam array.</p>
+    <p><strong>Langkah-langkah</strong>:</p>
+    <ol>
+        <li>Mulai dari elemen pertama.</li>
+        <li>Bandingkan dengan nilai target; jika cocok, return indeks.</li>
+        <li>Jika tidak, lanjut ke elemen berikutnya.</li>
+        <li>Jika sampai akhir tidak ditemukan, return "tidak ada".</li>
+    </ol>
+    <p><strong>Pseudocode</strong>:</p>
+    <pre><code>function linearSearch(array, target):
+    for i from 0 to length of array - 1:
+        if array[i] == target:
+            return i
+    return -1</code></pre>
+    <p><strong>Contoh</strong>: Array [10, 20, 30], Target 20 → Output: Indeks 1.</p>
+
+    <h2>Tips untuk Belajar Lebih Lanjut</h2>
+    <ul>
+        <li><strong>Latihan</strong>: Coba implementasikan algoritma di atas dalam bahasa pemrograman favoritmu. Gunakan platform seperti LeetCode atau HackerRank untuk soal tambahan.</li>
+        <li><strong>Sumber</strong>: Buku "Introduction to Algorithms" oleh Cormen et al., atau tutorial online di Khan Academy dan Coursera.</li>
+        <li><strong>Konsep Lanjutan</strong>: Setelah dasar, pelajari kompleksitas algoritma (Big O), rekursi, dan struktur data seperti stack/queue.</li>
+    </ul>
+    <p>Jika Anda ingin contoh spesifik, penjelasan lebih detail, atau materi tentang algoritma tertentu (misalnya sorting atau searching), beri tahu saya!</p>
+        </ol>
+    </section>
+    
+    <section id="flowchart">
+        <h2>Flowchart</h2>
+        <p>Flowchart adalah representasi visual dari algoritma. Berikut adalah flowchart sederhana untuk mencari bilangan terbesar:</p>
+        <p>(Deskripsi: Mulai -> Input A, B, C -> Jika A > B -> Jika A > C -> Output A -> Jika tidak, Output C -> Jika B > C -> Output B -> Jika tidak, Output C -> Selesai)</p>
+        <p><em>Untuk gambar flowchart, Anda bisa menggunakan tools seperti Draw.io untuk membuatnya.</em></p>
+    </section>
+    
+    <section id="coding">
+        <h2>Contoh Coding</h2>
+        <p>Berikut adalah contoh kode Python untuk algoritma mencari bilangan terbesar:</p>
+        <pre>
+def cari_terbesar(a, b, c):
+    if a > b:
+        if a > c:
+            return a
+        else:
+            return c
+    else:
+        if b > c:
+            return b
+        else:
+            return c
+
+# Contoh penggunaan
+print(cari_terbesar(5, 10, 3))  # Output: 10
+        </pre>
+    </section>
+    
+    <section id="latihan">
+        <h2>Latihan Soal Interaktif</h2>
+        <div class="quiz">
+            <div class="question">
+                <p>1. Apa itu algoritma?</p>
+                <input type="radio" name="q1" value="a"> a) Bahasa pemrograman<br>
+                <input type="radio" name="q1" value="b"> b) Urutan langkah-langkah logis<br>
+                <input type="radio" name="q1" value="c"> c) Jenis komputer<br>
+            </div>
+            <div class="question">
+                <p>2. Apa fungsi flowchart?</p>
+                <input type="radio" name="q2" value="a"> a) Menjalankan kode<br>
+                <input type="radio" name="q2" value="b"> b) Representasi visual algoritma<br>
+                <input type="radio" name="q2" value="c"> c) Menyimpan data<br>
+            </div>
+            <button onclick="checkAnswers()">Periksa Jawaban</button>
+            <div id="result"></div>
+        </div>
+    </section>
+
+    <script>
+        function checkAnswers() {
+            let score = 0;
+            const q1 = document.querySelector('input[name="q1"]:checked');
+            const q2 = document.querySelector('input[name="q2"]:checked');
+            
+            if (q1 && q1.value === 'b') score++;
+            if (q2 && q2.value === 'b') score++;
+            
+            document.getElementById('result').innerText = `Skor Anda: ${score}/2`;
+        }
+    </script>
+</body>
+</html>
